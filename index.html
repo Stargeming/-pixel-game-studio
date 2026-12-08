@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090d16">
-<meta name="description" content="Pixel SAM Studio creates engaging indie games and custom game experiences.">
-<title>Pixel SAM Studio | Game Development</title>
+<meta name="description" content="PIXEL GAME STUDIO creates engaging indie games and custom game experiences.">
+<title>PIXEL GAME STUDIO | Game Development</title>
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -53,12 +53,44 @@ footer{
  section{padding:55px 6%}
  .hero{padding:80px 6%}
 }
+
+.project-form {
+  max-width: 600px;
+  margin: 25px auto 0;
+  display: grid;
+  gap: 12px;
+  text-align: left;
+}
+.project-form label {
+  font-weight: 600;
+  margin-top: 8px;
+}
+.project-form input,
+.project-form select,
+.project-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  background: #151515;
+  color: #fff;
+  font: inherit;
+}
+.project-form textarea {
+  resize: vertical;
+}
+.project-form button {
+  cursor: pointer;
+  margin-top: 12px;
+}
+
 </style>
 </head>
 
 <body>
 <header>
-  <div class="logo">PIXEL SAM STUDIO</div>
+  <div class="logo">PIXEL GAME STUDIO</div>
   <nav>
     <a href="#games">Games</a>
     <a href="#services">Services</a>
@@ -74,7 +106,7 @@ footer{
   <p>
     We create fun, engaging and memorable games.
     From our own original ideas to custom game development,
-    welcome to Pixel SAM Studio.
+    welcome to PIXEL GAME STUDIO.
   </p>
   <a class="btn" href="#games">Explore Our Games</a>
 </section>
@@ -82,7 +114,7 @@ footer{
 <section id="games">
   <div class="tag">OUR PROJECTS</div>
   <h2>Our Games</h2>
-  <p class="muted">Explore games created by Pixel SAM Studio.</p>
+  <p class="muted">Explore games created by PIXEL GAME STUDIO.</p>
 
   <div class="cards">
     <div class="card">
@@ -123,9 +155,9 @@ footer{
 
 <section id="about">
   <div class="tag">OUR STUDIO</div>
-  <h2>About Pixel SAM Studio</h2>
+  <h2>About PIXEL GAME STUDIO</h2>
   <p class="muted">
-    Pixel SAM Studio is an independent game development studio
+    PIXEL GAME STUDIO is an independent game development studio
     focused on creating enjoyable games and meaningful player experiences.
     We believe great games begin with creativity, quality and player feedback.
   </p>
@@ -133,12 +165,53 @@ footer{
 </main>
 
 
+
+<section id="project-request">
+  <div class="tag">START A PROJECT</div>
+  <h2>Request a Game Project</h2>
+  <p class="muted">
+    Have a game idea? Tell us about it and let's build something great.
+  </p>
+
+  <form id="projectForm" class="project-form">
+    <label for="clientName">Your Name</label>
+    <input id="clientName" type="text" placeholder="Enter your name" required>
+
+    <label for="gameType">What do you want to build?</label>
+    <select id="gameType" required>
+      <option value="">Choose project type</option>
+      <option>Mobile Game</option>
+      <option>Web Browser Game</option>
+      <option>2D Game</option>
+      <option>3D Game</option>
+      <option>Game Improvement</option>
+      <option>Other</option>
+    </select>
+
+    <label for="budget">Your Budget (Optional)</label>
+    <select id="budget">
+      <option value="Not decided">Not decided</option>
+      <option>Below ₹1,000</option>
+      <option>₹1,000–₹5,000</option>
+      <option>₹5,000–₹10,000</option>
+      <option>Above ₹10,000</option>
+    </select>
+
+    <label for="projectDetails">Describe Your Game Idea</label>
+    <textarea id="projectDetails" rows="5"
+      placeholder="Tell us what kind of game you want..."
+      required></textarea>
+
+    <button class="btn" type="submit">Send Project Request</button>
+  </form>
+</section>
+
 <section id="contact">
   <div class="tag">GET IN TOUCH</div>
   <h2>Let's Build Something Together</h2>
   <p class="muted">
     Have a game idea or need game development services?
-    Contact Pixel SAM Studio.
+    Contact PIXEL GAME STUDIO.
   </p>
   <a class="btn"
      href="https://wa.me/919064917573?text=Hello%20Pixel%20SAM%20Studio!%20I%20want%20to%20discuss%20a%20game%20project."
@@ -149,7 +222,7 @@ footer{
 </section>
 
 <footer>
-  © 2026 Pixel SAM Studio. All rights reserved.
+  © 2026 PIXEL GAME STUDIO. All rights reserved.
   <br>Made with creativity and passion for games.
 </footer>
 </body>
